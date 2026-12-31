@@ -11,7 +11,7 @@ Final-year B.Tech student in Electronics and Communication Engineering at Narula
 | Project | What I built | Stack |
 |---|---|---|
 | [StartupMinds](https://github.com/Sohanoo7/startupMinds) | Fundraising and investor collaboration platform with founder, investor, reviewer and administrative workspaces; PostgreSQL migrations, RLS, pitch review and matching. [Live app](https://startupminds.vercel.app/) · [Interactive demo](https://startupminds.vercel.app/demo) | Next.js, TypeScript, Supabase, Groq |
-| [HireSense AI](https://github.com/Sohanoo7/HireSense-AI) | Resume parsing, recruiter workspaces, explainable candidate-to-role matching with TF-IDF and skill coverage, and structured interview guidance with optional Gemini analysis. | FastAPI, Python, React, SQLAlchemy, scikit-learn, Gemini |
+| [HireSense AI](https://github.com/Sohanoo7/HireSense-AI) | Resume parsing, recruiter workspaces, explainable candidate-to-role matching with TF-IDF and skill coverage, and structured interview guidance with optional Gemini analysis. [Live portfolio demo](https://hiresense-ai-one.vercel.app/) | FastAPI, Python, React, SQLAlchemy, scikit-learn, Gemini |
 | [Spotify Analysis Dashboard](https://github.com/Sohanoo7/Spotify_Analysis_Dashboard) | Data analysis and visualization project. | Data analytics |
 
 ## Technical skills
@@ -36,6 +36,7 @@ Final-year B.Tech student in Electronics and Communication Engineering at Narula
 - **B.Tech, Electronics and Communication Engineering** — Narula Institute of Technology, MAKAUT (2023–2027)
 - **Programming in Java** — NPTEL, 12-week course (July–October 2025), 75%
 - **Data Analyst Internship** — Classroom Tech, three months (certificate issued December 2026)
+- **Python Fullstack Developer Virtual Internship** — EduSkills
 
 ## Connect
 
