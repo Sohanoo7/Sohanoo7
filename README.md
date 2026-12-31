@@ -10,6 +10,7 @@
   <a href="mailto:sohanchakraborty332@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://sohan-portfolio-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://leetcode.com/u/sohanchakraborty332/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.kaggle.com/sohanoo7"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
   <a href="https://github.com/Sohanoo7?tab=repositories"><img src="https://img.shields.io/badge/Projects-24292e?style=flat-square&logo=github&logoColor=white" alt="Projects"/></a>
   <img src="https://img.shields.io/badge/Kolkata,_West_Bengal,_India-57606a?style=flat-square&logo=googlemaps&logoColor=white" alt="Kolkata, West Bengal, India"/>
 </p>
