@@ -106,12 +106,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>NPTEL · Programming in Java</b><br/><sub>Completed the 12-week certification, July–October 2025, with a score of 75%.</sub></td>
+    <td width="50%" valign="top"><b>NPTEL · Programming in Java</b><br/><sub>Earned the Elite designation in the 12-week IIT Kharagpur NPTEL course, July–October 2025, with a consolidated score of 75%.</sub></td>
     <td width="50%" valign="top"><b>Classroom Tech · Data Analyst Internship</b><br/><sub>Completed three months of applied data analytics work; certificate issued 16 December 2026.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b>Two deployed full-stack portfolio applications</b><br/><sub>StartupMinds and HireSense AI, with deployed interfaces, backend workflows, versioned database migrations and automated quality checks.</sub></td>
-    <td width="50%" valign="top"><b>EduSkills · Python Fullstack Developer Virtual Internship</b><br/><sub>Completed a structured virtual internship in Python full-stack development.</sub></td>
+    <td width="50%" valign="top"><b>EduSkills · Python Fullstack Developer Virtual Internship</b><br/><sub>Completed the 10-week AICTE–EduSkills virtual internship (January–March 2026), earning Grade O (Outstanding).</sub></td>
   </tr>
 </table>
 
@@ -122,19 +122,21 @@
 
 ### Certificates
 
+Click any certificate to view the full-resolution image.
+
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <img src="https://img.shields.io/badge/NPTEL-Java-blue?style=flat-square&logo=openjdk&logoColor=white" alt="NPTEL Java certification"/><br/>
-      <b>Programming in Java</b><br/><sub>NPTEL · July–October 2025 · 75%</sub>
+      <a href="assets/certificates/nptel-programming-in-java.jpg"><img src="assets/certificates/nptel-programming-in-java.jpg" alt="Sohan Chakraborty's NPTEL Programming in Java Elite certificate" height="130"/></a><br/>
+      <b>Programming in Java</b><br/><sub>NPTEL · IIT Kharagpur<br/>July–October 2025 · Elite (75%)</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="https://img.shields.io/badge/Classroom_Tech-Internship-217346?style=flat-square" alt="Classroom Tech internship"/><br/>
-      <b>Data Analyst Internship</b><br/><sub>Classroom Tech · July–September 2026<br/>Issued 16 December 2026</sub>
+      <a href="assets/certificates/classroom-tech-data-analyst.jpg"><img src="assets/certificates/classroom-tech-data-analyst.jpg" alt="Sohan Chakraborty's Classroom Tech Data Analyst Internship certificate" height="130"/></a><br/>
+      <b>Data Analyst Internship</b><br/><sub>Classroom Tech · 3 months<br/>Issued 16 December 2026</sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <img src="https://img.shields.io/badge/EduSkills-Python_Fullstack-3776AB?style=flat-square&logo=python&logoColor=white" alt="EduSkills Python internship"/><br/>
-      <b>Python Fullstack Developer Virtual Internship</b><br/><sub>EduSkills · completion certificate</sub>
+      <a href="assets/certificates/eduskills-python-fullstack.jpg"><img src="assets/certificates/eduskills-python-fullstack.jpg" alt="Sohan Chakraborty's AICTE EduSkills Python Fullstack Developer Virtual Internship certificate" height="130"/></a><br/>
+      <b>Python Fullstack Developer Virtual Internship</b><br/><sub>AICTE–EduSkills · January–March 2026<br/>10 weeks · Grade O (Outstanding)</sub>
     </td>
   </tr>
 </table>
